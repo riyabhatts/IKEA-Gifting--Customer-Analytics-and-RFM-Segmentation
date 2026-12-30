@@ -166,4 +166,4 @@ It includes slicers for country, segment, churn status and date.
 
 ## Author
 
-**Mansi Goel**, Data Analyst
+**Riya Bhatt**, Aspiring Data Analyst
