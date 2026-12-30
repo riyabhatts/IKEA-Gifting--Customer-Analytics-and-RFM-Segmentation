@@ -108,7 +108,7 @@ The Power BI report contains:
 ![Business Overview](images/Overview.png)
 
 ### RFM Analysis (segment and country comparisons)
-![RFM Analysis](images/RFMAnalysis.png)
+![RFM Analysis](images/RFM Analysis.png)
 
 It includes slicers for country, segment, churn status and date.
 
