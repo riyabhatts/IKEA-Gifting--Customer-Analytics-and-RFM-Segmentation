@@ -101,6 +101,14 @@ The Power BI report contains:
 - **Home Page:** landing and navigation
 - **Business Overview:** customers, revenue, churn and trends over time
 - **RFM Analysis:** segment and country comparisons
+### Home Page (landing and navigation)
+![Home Page](images/Home.png)
+
+### Business Overview (customers, revenue, churn and trends over time)
+![Business Overview](images/Overview.png)
+
+### RFM Analysis (segment and country comparisons)
+![RFM Analysis](images/RFMAnalysis.png)
 
 It includes slicers for country, segment, churn status and date.
 
